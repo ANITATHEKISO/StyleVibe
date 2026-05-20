@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact StyleVibe Clothing Co. – Reach us by email, phone or social media. We're based in Gaborone, Botswana.">
+  <title>Contact | StyleVibe Clothing Co.</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Nunito:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo-wrap">
+        <div class="logo-icon">SV</div>
+        <h1>Style<span>Vibe</span></h1>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="collections.html">Collections</a>
+        <a href="about.html">About</a>
+        <a href="sizeguide.html">Size Guide</a>
+        <a href="contact.html">Contact</a>
+        <a href="feedback.html">Feedback</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== PAGE BANNER ===== -->
+  <div class="page-banner">
+    <h2>CONTACT US</h2>
+    <p>We'd love to hear from you — get in touch.</p>
+  </div>
+
+  <!-- ===== CONTACT LAYOUT ===== -->
+  <section class="section">
+    <div class="section-inner">
+      <div class="contact-layout">
+
+        <!-- Info Card -->
+        <div class="contact-info-card">
+          <h3>Get in Touch</h3>
+
+          <div class="info-item">
+            <span class="info-icon">📍</span>
+            <div>
+              <span class="info-label">Location</span>
+              <span class="info-value">Gaborone, Botswana<br>Pop-up locations announced on Instagram</span>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <span class="info-icon">📞</span>
+            <div>
+              <span class="info-label">Phone / WhatsApp</span>
+              <span class="info-value"><a href="tel:+26773800279">+267 73800279</a></span>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <span class="info-icon">✉️</span>
+            <div>
+              <span class="info-label">Email</span>
+              <span class="info-value"><a href="mailto:hello@stylevibe.co.bw">hello@stylevibe.co.bw</a></span>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <span class="info-icon">🕐</span>
+            <div>
+              <span class="info-label">Response Time</span>
+              <span class="info-value">We respond within 24 hours on business days (Mon–Fri)</span>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <span class="info-icon">📸</span>
+            <div>
+              <span class="info-label">Social Media</span>
+              <span class="info-value">Follow us for lookbooks, drops &amp; events</span>
+            </div>
+          </div>
+
+          <div class="social-links">
+            <a href="https://instagram.com/StyleVibeBW" class="social-btn instagram" target="_blank" rel="noopener">📸 Instagram</a>
+            <a href="https://facebook.com/StyleVibeBW" class="social-btn facebook" target="_blank" rel="noopener">📘 Facebook</a>
+            <a href="https://tiktok.com/@StyleVibeBW" class="social-btn tiktok" target="_blank" rel="noopener">🎵 TikTok</a>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="form-card">
+          <p class="label-tag">Send a Message</p>
+          <h2 style="font-family:var(--font-display);font-size:2rem;letter-spacing:2px;color:var(--text-main);margin:6px 0 4px;">Drop Us a Line</h2>
+          <p style="color:var(--text-muted);font-size:0.88rem;margin-bottom:24px;">Have a question about sizing, an order, or a collaboration? Fill in the form below.</p>
+
+          <form action="https://formspree.io/f/yourFormID" method="POST" onsubmit="return validateContact()">
+            <div class="form-group">
+              <label for="cname">Full Name <span style="color:var(--brand-orange);">*</span></label>
+              <input type="text" id="cname" name="name" placeholder="e.g. Keabetswe Molefe" required>
+            </div>
+            <div class="form-group">
+              <label for="cemail">Email Address <span style="color:var(--brand-orange);">*</span></label>
+              <input type="email" id="cemail" name="email" placeholder="you@example.com" required>
+            </div>
+            <div class="form-group">
+              <label for="csubject">Subject <span style="color:var(--brand-orange);">*</span></label>
+              <input type="text" id="csubject" name="subject" placeholder="e.g. Order enquiry / Collaboration" required>
+            </div>
+            <div class="form-group">
+              <label for="cmessage">Message <span style="color:var(--brand-orange);">*</span></label>
+              <textarea id="cmessage" name="message" placeholder="Write your message here..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn-brand" style="width:100%;">Send Message</button>
+            <div class="alert" id="contactMsg" role="alert"></div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div class="footer-brand"><h3>Style<span>Vibe</span></h3><p>Contemporary African fashion blending modern streetwear with bold Batswana-inspired prints.</p></div>
+        <div class="footer-col"><h4>Shop</h4><a href="collections.html">All Collections</a><a href="collections.html">T-Shirts</a><a href="collections.html">Hoodies</a><a href="collections.html">Bottoms</a></div>
+        <div class="footer-col"><h4>Info</h4><a href="about.html">About Us</a><a href="sizeguide.html">Size Guide</a><a href="contact.html">Contact</a><a href="feedback.html">Feedback</a></div>
+        <div class="footer-col"><h4>Contact</h4><p>📍 Gaborone, Botswana</p><p>📞 +267 73800279</p><p>✉️ hello@stylevibe.co.bw</p></div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 StyleVibe Clothing Co. All rights reserved.</p>
+        <p>Proudly African 🌍</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/26773800279" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">💬</a>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
